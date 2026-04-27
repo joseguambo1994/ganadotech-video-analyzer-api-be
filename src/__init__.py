@@ -1,0 +1,1 @@
+"""Ganadotech video analyzer backend."""
